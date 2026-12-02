@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mjuk Collective mark">
+  <rect width="64" height="64" rx="12" fill="#EDE3D3" />
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="none" stroke="#C9B69B" stroke-width="1.5" />
+  <text
+    x="32"
+    y="44"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="40"
+    font-weight="400"
+    letter-spacing="-1"
+    fill="#795C49"
+  >
+    m
+  </text>
+</svg>
